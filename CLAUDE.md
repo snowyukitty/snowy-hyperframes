@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Claude Code adapter — snowy-hyperframes
 
 Read and follow [`AGENTS.md`](AGENTS.md) in this directory; it is the canonical agent
